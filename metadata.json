@@ -1,0 +1,8 @@
+{
+  "name": "Muhammad Ibrahim Abrahimi | Samson Properties",
+  "description": "Residential real estate advisory by Muhammad Ibrahim Abrahimi with Samson Properties in Woodbridge and Northern Virginia. Buying, selling, and neighborhood guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
